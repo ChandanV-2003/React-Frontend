@@ -1,5 +1,7 @@
 export default function EffectExample() {
     return(
-        <div></div>
+        <div>
+            <h1>USEEFFECT example</h1>
+        </div>
     )
 }
