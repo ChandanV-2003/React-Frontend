@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>Local storage</head>
+    <body>
+        <h2>Local storage</h2>
+        <form>
+            <input type />
+        </form>
+        <script>
+            // store city name in a variable called as city 
+            localStorage.setItem('city', 'mysore')
+            localStorage.setItem('population', 100000) // even the we set number it will store as an 'string'
+
+            // read the key
+            console.log(localStorage.getItem('city'))
+
+            //how to store an object in localstorage
+            const person = {
+                name: 'arun',
+                email: 'arun@gmail.com'
+            }
+
+            //bydefault person.toString() -> [object Object]
+            //while storing JSON.stringify()
+            localStorage.setIem('person', JSON.stringify(person))
+
+            //while reading JSON.parse()
+            console.log('name', JSON.parse(localStorage.getItem('person')).name
+        )
+
+        </script>
+    </body>
+</html>
